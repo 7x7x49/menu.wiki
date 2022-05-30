@@ -1,4 +1,4 @@
-## ##                                             Welcome to the menu Machomix!
+                                            Welcome to the menu Machomix!
 > > > This mobile application is available for 99%. We have created a short Maсhomix menu, which has:
 * Burgers;
 * Drinks;
