@@ -1,1 +1,1 @@
-Welcome to the menu wiki!
+пусто тут
