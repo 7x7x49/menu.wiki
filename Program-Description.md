@@ -3,4 +3,4 @@
 * Burgers;
 * Drinks;
 * Hotter.
-> > > There are two Activities here: the main menu and the composition of three of the corresponding sections.There is also a function of switching back.
+> > > There are two Activities here: the main menu and the composition of three of the corresponding sections. There is also a function of switching back.
